@@ -1,4 +1,4 @@
 # Installation
-1. Edit the file "db_settings.php" according to you database settings
-2. Run the file setup.php on your browser
+1. Edit the file "_db_settings.php_" according to you database settings
+2. Run the file "_setup.php_" on your browser
 ...If everything has gone right the message "Well done! :)" has appeared on the screen.
